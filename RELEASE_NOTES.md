@@ -1,3 +1,7 @@
+Azeroth Survivor Reborn Trainer v1.1.4
+
+- Fix OCR screen capture: use `PW_RENDERFULLCONTENT` when calling `PrintWindow`, so the game frame is captured reliably instead of reporting "The game did not return a screenshot."
+
 Azeroth Survivor Reborn Trainer v1.1.3
 
 - Memory Read mode and the `--mode` and `--find` command-line arguments are removed. Find always locates the Stats panel with OCR, then reads and sets values in memory.
